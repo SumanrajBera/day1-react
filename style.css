@@ -1,0 +1,168 @@
+:root {
+  --bg-primary-color: #f4f4f4;
+  --text-color: #181818;
+  --pad-sm: 0.5rem;
+  --pad-md: 1rem;
+  --pad-lg: 1.5rem;
+  --pad-xl: 2rem;
+  --pad-2xl: 2.5rem;
+  --pad-3xl: 3rem;
+  --mar-sm: 0.5rem;
+  --mar-md: 1rem;
+  --mar-lg: 1.5rem;
+  --mar-xl: 2rem;
+  --mar-2xl: 2.5rem;
+  --mar-3xl: 3rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+}
+main #main {
+  width: 100%;
+  height: 100%;
+}
+main #main nav {
+  width: 100%;
+  height: 70px;
+  background-color: var(--bg-primary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--pad-sm) var(--pad-md);
+}
+main #main nav .logo {
+  width: 3rem;
+  aspect-ratio: 1/1;
+}
+main #main nav .logo img {
+  width: 100%;
+}
+main #main nav .links {
+  font-weight: 500;
+  display: none;
+  gap: 1rem;
+  text-transform: capitalize;
+}
+main #main nav .links .link {
+  cursor: pointer;
+}
+main #main nav .callDiv {
+  display: none;
+  align-items: center;
+  cursor: pointer;
+}
+main #main nav .callDiv p {
+  font-weight: 500;
+  text-decoration: underline;
+  text-transform: capitalize;
+}
+main #main nav .menu {
+  font-size: 1.2rem;
+}
+main #main .hero {
+  width: 100%;
+  height: calc(100% - 70px);
+  max-width: 1600px;
+  max-height: 720px;
+  margin-inline: auto;
+  padding-block: var(--pad-lg) 0;
+  padding-inline: var(--pad-md);
+  overflow: hidden;
+  display: flex;
+  gap: 0.5rem;
+}
+main #main .hero .fdiv {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0.4;
+  writing-mode: sideways-lr;
+  height: 98%;
+}
+main #main .hero .fdiv .line {
+  width: 5px;
+}
+main #main .hero .fdiv .line {
+  height: 3px;
+  background-color: #181818;
+  flex: 1;
+  margin-top: 0.2rem;
+  border-radius: 50px;
+}
+main #main .hero .gdiv {
+  width: 100%;
+}
+main #main .hero .gdiv .sdiv .top {
+  display: flex;
+  gap: 1rem;
+}
+main #main .hero .gdiv .sdiv .top .num {
+  font-size: 3rem;
+  font-weight: 200;
+}
+main #main .hero .gdiv .sdiv .top .num + p {
+  margin-left: 1rem;
+  font-weight: 600;
+  opacity: 0.5;
+}
+main #main .hero .gdiv .sdiv .bottom h1 {
+  font-size: clamp(9rem, 20vw, 20rem);
+  font-weight: 400;
+  line-height: 1;
+  position: relative;
+  left: -0.08em;
+  letter-spacing: -0.08em;
+}
+main #main .hero .gdiv img {
+  flex: 1;
+  width: 100%;
+  max-height: 600px;
+}
+
+@media (min-width: 600px) {
+  main #main nav .links {
+    display: flex;
+  }
+  main #main nav .callDiv {
+    display: flex;
+  }
+  main #main nav .menu {
+    display: none;
+  }
+  main #main .hero .gdiv {
+    display: flex;
+  }
+  main #main .hero .gdiv img {
+    max-height: 800px;
+  }
+}
+@media (min-width: 1000px) {
+  main #main .hero {
+    gap: 1rem;
+  }
+  main #main .hero .gdiv {
+    display: flex;
+  }
+  main #main .hero .gdiv img {
+    height: 1000px;
+    max-height: 1200px;
+  }
+}/*# sourceMappingURL=style.css.map */
